@@ -1,0 +1,77 @@
+
+
+/* Styles généraux du corps */
+body {
+font-family: 'Arial', sans-serif; /*Typographie moderne */
+font-size: 16px; /*Taille de police de base */
+line-height: 1.6; /*Hauteur de ligne pour un meilleur espacement */
+color: #333; /*Couleur du texte principale */
+background-color: #f9f9f9; /*Couleur d'arrière-plan douce */
+margin: 1;
+padding: 0;
+}
+/* Styles pour le conteneur principal */
+.container {
+max-width: 1200px; /*Largeur maximale du conteneur */
+margin: 0 auto; /*Centrer le conteneur */
+padding: 20px; /*Espacement interne */
+}
+/* Styles de l'en-tête */
+header {
+background-color: #007bff; /*Couleur de fond de l'en-tête */
+color: #ffffff; /*Couleur du texte de l'en-tête */
+padding: 15px 20px; /*Espacement interne de l'en-tête */
+text-align: center; /*Centrer le texte */
+}
+/* Styles des formulaires */
+form {
+background-color: #ffffff; /*Fond blanc pour le formulaire */
+border-radius: 8px; /*Coins arrondis */
+padding: 20px; /*Espacement interne du formulaire */
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /*Ombre douce */
+margin-top: 20px; /*Marge supérieure */
+}
+/* Styles pour les champs de saisie */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+width: 100%; /* Largeur pleine */
+padding: 10px; /* Espacement interne */
+margin: 10px 0; /* Marge autour des champs */
+border: 1px solid #ccc; /* Bordure grise */
+border-radius: 4px; /* Coins arrondis */
+box-sizing: border-box; /* Inclure le padding et la bordure dans la largeur totale */
+}
+/* Styles pour le bouton */
+button {
+background-color: #28a745; /*Couleur verte pour le bouton */
+color: white; /*Couleur du texte dans le bouton */
+border: none; /*Supprimer la bordure par défaut */
+border-radius: 4px; /*Arrondir les coins du bouton */
+padding: 12px; /*Espacement interne du bouton */
+cursor: pointer; /*Curseur pointer pour l'interaction */
+transition: background-color 0.3s ease; /*Transition douce pour l'effet de survol */
+}
+/* Effets de survol pour le bouton */
+button:hover {
+background-color: #218838; /*Couleur d'arrière-plan lors du survol */
+}
+/* Styles pour les balises d'étiquettes */
+label {
+font-weight: bold; /* Mettre les étiquettes en gras */
+margin-top: 10px; /* Marge supérieure pour les étiquettes */
+display: block; /* Forcer les étiquettes à occuper toute la largeur */
+}
+/* Responsive - styles pour mobile */
+@media (max-width: 768px) {
+.container {
+padding: 10px; /* Réduire l'espacement interne pour les petits appareils */
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+padding: 8px; /* Réduire l'espacement interne des champs */
+}
+}
